@@ -1,4 +1,4 @@
-## ## Overview
+## Overview
 
 This session focused on the design and characterization of a CMOS inverter using Magic and ngspice. The workflow began with understanding SPICE deck creation and CMOS inverter operation, followed by simulation in ngspice to analyze the voltage transfer characteristics and switching behavior of the inverter.
 
