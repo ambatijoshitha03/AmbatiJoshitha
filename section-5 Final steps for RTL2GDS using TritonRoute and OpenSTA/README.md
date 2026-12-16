@@ -18,6 +18,7 @@ Parasitic extraction is performed after routing to identify the resistance and c
 ## <img width="655" height="473" alt="image" src="https://github.com/user-attachments/assets/2938aa72-8bda-453b-b790-9013bb19e8ea" />
 TritonRoute is the detailed routing engine used in the OpenROAD flow. It utilizes preprocessed route guides generated during global routing and ensures inter-guide connectivity while maintaining DRC compliance. Route guide preprocessing includes splitting, merging, and bridging operations to create efficient routing paths. The router supports intra-layer parallel routing and inter-layer sequential routing to achieve optimized and manufacturable interconnects.
 
+## Lab:
 ## <img width="1306" height="771" alt="WhatsApp Image 2026-12-16 at 7 45 49 PM" src="https://github.com/user-attachments/assets/41dafe39-9650-46fd-b761-dce8cb32e161" />
 ## <img width="1323" height="798" alt="WhatsApp Image 2026-12-16 at 7 45 50 PM" src="https://github.com/user-attachments/assets/16eb56d8-eab3-456d-9e83-f14860cf5883" />
 ## <img width="1308" height="831" alt="WhatsApp Image 2026-12-16 at 7 50 29 PM" src="https://github.com/user-attachments/assets/c59f771a-12f7-42af-bd03-b94032bb41de" />
