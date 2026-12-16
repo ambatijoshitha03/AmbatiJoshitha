@@ -83,11 +83,14 @@ The synthesis report displays the statistics of the picorv32a design after logic
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-12-51" src="https://github.com/user-attachments/assets/ce125c6c-a54b-4151-97aa-991b917ef8cd" />
 ##
 This section of the synthesis report shows the utilization of various Sky130 standard cells. The number of D Flip-Flops (sky130_fd_sc_hd__dfxtp_2) present in the design is 1613. The chip area reported after synthesis is 147712.9184 square microns.
+
 Flop Ratio Calculation
+
 Flop Ratio = Number of D Flip-Flops / Total Number of Cells
 = 1613 / 14876
 = 0.10842
 Percentage of D Flip-Flops = 10.842%
+
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-21-26" src="https://github.com/user-attachments/assets/1848621f-1ef8-4341-959c-f73d4a78ac2a" />
 ##
 The synthesis statistics were verified from the generated report file 1-yosys_4.stat.rpt. This report contains detailed information regarding cell count, resource utilization, and area estimation produced by the Yosys synthesis tool.
