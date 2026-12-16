@@ -78,6 +78,42 @@ After the formation of LDD regions, heavily doped source and drain regions are c
 ### Contacts and Interconnect Formation
 After the source and drain regions are formed, contacts and local interconnects are created to electrically connect different parts of the transistor. Titanium Nitride (TiN) is deposited and patterned to provide low-resistance connections, while unwanted TiN regions are removed using RCA cleaning. Higher-level metal layers are then formed to establish connections between different devices on the chip. Contact holes and vias are introduced to connect multiple metal layers, enabling signal and power routing throughout the integrated circuit. These interconnect structures complete the electrical connectivity required for circuit operation.
 
+## Opening CMOS Inverter Layout in Magic
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-38-43" src="https://github.com/user-attachments/assets/929ef93c-4134-4f20-ae34-2e05e7611ec4" />
+#
+To access the standard cell design directory and load the required Sky130 technology file before opening the CMOS inverter layout in Magic.
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-40-41" src="https://github.com/user-attachments/assets/8ffd855f-deeb-4a00-b8d6-d64beb7f7894" />
+#
+To load and visualize the CMOS inverter layout in Magic for studying its physical design and layer structures.
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-45-35" src="https://github.com/user-attachments/assets/deca79d1-8f59-4f8e-9083-4bebe27329ec" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-46-03" src="https://github.com/user-attachments/assets/6436cd0d-d2bb-49ab-b759-c48f033b8743" />
+#
+To inspect and identify the layers and devices present in the layout using the `what` command in the tkcon window.
+
+## Identifying PMOS Layers in Magic Layout
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-50-02" src="https://github.com/user-attachments/assets/2332af70-416a-49f4-b663-c35a84b6eba4" />
+#
+To inspect the PMOS region of the CMOS inverter layout and identify the layers associated with the PMOS transistor using the `what` command.
+## Identifying NMOS Layers in Magic Layout
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 18-50-48" src="https://github.com/user-attachments/assets/79b6e1d0-a052-4c2c-879c-d2c2de8c2110" />
+#
+To examine the NMOS region of the CMOS inverter layout and verify the corresponding layers and labels present in the design.
+
+## Layout Extraction using Magic
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 19-00-31" src="https://github.com/user-attachments/assets/496f44e9-f918-46b3-86aa-62521e1369b8" />
+#
+To extract the inverter layout and generate an extraction file (`.ext`) for further SPICE netlist generation and circuit characterization.
+
+
+
+
+
 
 
 
