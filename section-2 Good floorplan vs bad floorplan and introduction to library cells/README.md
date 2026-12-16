@@ -2,9 +2,14 @@
 
 ## Floorplan Generation using OpenLANE
 
-command used run_floorplan
+#
+The floorplanning and placement stages of the OpenLANE flow. The session started with understanding the various factors considered during floorplanning, such as core area, die area, utilization factor, aspect ratio, macros, IPs, power planning, pin placement, and standard cells.
+After studying these concepts, the floorplanning process was executed for the picorv32a design. The generated reports and DEF files were examined to understand the physical dimensions of the design and the floorplan structure. The floorplan was then loaded into Magic for visualization and inspection.
+The placement stage was performed next using OpenLANE. During this stage, standard cells were arranged within the core area while considering routing resources and design constraints. The placement results were also viewed in Magic to examine the arrangement of cells before proceeding to later stages of the physical design flow
 
 ## Floorplan Execution and Core Area Generation
+
+command used run_floorplan
 
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-42-34" src="https://github.com/user-attachments/assets/ab6ed28d-c401-4f8a-8f89-0a9831e1c7b9" />
 #
@@ -19,7 +24,7 @@ Die Area Dimensions
 
 - Width = 660.685 μm
 - Height = 671.405 μm
-- 
+
 Core Area Dimensions
 
 - Width = 649.52 μm
