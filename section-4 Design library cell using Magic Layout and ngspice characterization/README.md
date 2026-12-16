@@ -1,1 +1,50 @@
+## Power-Aware Clock Tree Synthesis (CTS)
+## <img width="955" height="529" alt="Screenshot 2026-12-13 143905" src="https://github.com/user-attachments/assets/5bd1604a-5c6b-4154-8088-cbc671cd41ba" />
+Power-Aware Clock Tree Synthesis (CTS) is used to distribute the clock signal efficiently while minimizing power consumption, clock skew, and latency. The clock network is built using multiple levels of buffers, where each buffer stage drives nearly identical capacitive loads. Maintaining equal load distribution and using identical buffers at the same hierarchy level helps achieve balanced clock propagation, improved timing performance, and reduced switching power. This approach ensures that clock signals reach all sequential elements simultaneously, contributing to reliable and energy-efficient circuit operation.
+## Setup Timing Analysis in Synchronous Digital Circuits
+
+## <img width="1384" height="705" alt="WhatsApp Image 2026-12-16 at 6 13 28 PM" src="https://github.com/user-attachments/assets/cb8c26e6-6e5c-4ad1-8e63-c1e79af85958" />
+## <img width="1354" height="687" alt="WhatsApp Image 2026-12-16 at 6 13 29 PM jpeg" src="https://github.com/user-attachments/assets/38472840-b21d-4a3c-9f9d-57ddd071d6cb" />
+Setup timing analysis verifies whether data launched from a source flip-flop can successfully reach and be captured by the destination flip-flop before the next active clock edge. The source register is called the Launch Flip-Flop, while the destination register is known as the Capture Flip-Flop. Data propagates through combinational logic between these two sequential elements, and the total propagation delay must remain within the available clock period.
+
+For ideal clocks, the combinational delay must be less than the clock period (θ < T). However, in practical designs, factors such as setup time, clock skew, clock uncertainty, jitter, interconnect delay, and buffer delay reduce the available timing margin. Therefore, setup timing is generally expressed as:
+
+CLK-to-Q Delay + Combinational Delay < Clock Period – Setup Time – Clock Skew – Clock Uncertainty
+
+The difference between the Data Required Time and Data Arrival Time is called Slack. A positive slack indicates that the timing requirement is satisfied, whereas a negative slack results in a setup violation. Static Timing Analysis (STA) tools such as OpenSTA are used to identify these violations and guide timing optimization techniques including gate sizing, fanout reduction, buffering, and logic restructuring.
+## <img width="1200" height="700" alt="WhatsApp Image 2026-12-16 at 6 13 30 PM (1)" src="https://github.com/user-attachments/assets/486911bd-bed8-4813-904e-f9039a952e17" />
+Crosstalk occurs when adjacent signal wires interact through coupling capacitance, causing unwanted interference. This interference introduces an additional delay, known as Delta Delay (Δ), which can alter clock arrival times and create clock skew. Excessive clock skew may lead to setup and hold timing violations, making proper routing, shielding, and clock tree balancing essential for reliable circuit operation.
+## DRC-Clean Clock Tree Implementation
+## <img width="632" height="510" alt="Screenshot 2026-12-14 232135" src="https://github.com/user-attachments/assets/93438916-03be-484a-8306-b5f2aad3ee6c" />
+A DRC-clean clock tree ensures that the clock network satisfies all physical design rules while maintaining timing integrity. During Clock Tree Synthesis (CTS), buffers are inserted strategically to balance clock delays, reduce skew, and distribute the clock signal efficiently across all sequential elements. Proper routing, spacing, and buffer placement help achieve reliable clock distribution without design rule violations, improving overall timing performance and signal integrity.
+## tracks.info
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-33-35" src="https://github.com/user-attachments/assets/6753caca-397d-49d4-87eb-9415f076d21a" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-37-05" src="https://github.com/user-attachments/assets/ac8154f6-58a6-4632-876a-c26ea02955e8" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-38-17" src="https://github.com/user-attachments/assets/97290b72-c625-45a5-957e-009ca34bf7be" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-51-25" src="https://github.com/user-attachments/assets/9b70ed75-9996-4f87-b7f9-b6da204e60be" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-53-42" src="https://github.com/user-attachments/assets/0fe6f237-2f6e-4e0b-b27c-db023ab7a526" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 18-56-13" src="https://github.com/user-attachments/assets/d2bda911-c08b-42e6-9e16-a2a2e2775884" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 18-57-01" src="https://github.com/user-attachments/assets/e85db18b-0510-44e6-8490-e0d8c990a897" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-13-21" src="https://github.com/user-attachments/assets/d7a3d6dd-84e3-4dc3-a854-e3e9f351af60" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-21-06" src="https://github.com/user-attachments/assets/ba94bc32-8237-45d2-bc85-bad3323c36b2" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-24-37" src="https://github.com/user-attachments/assets/5a0d4bbb-4a5c-4ca6-a719-70e00d1fce0a" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-29-23" src="https://github.com/user-attachments/assets/9b11f97a-392b-4692-ab76-3737e30161bf" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-30-55" src="https://github.com/user-attachments/assets/610ef523-118f-4510-ae36-fc52a95423dc" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 19-35-10" src="https://github.com/user-attachments/assets/f795197e-4bdf-4c13-a60f-e8c9dc43d579" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-08-05" src="https://github.com/user-attachments/assets/93a8c558-86db-4a06-bbf1-c4c0548c6073" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-40-15" src="https://github.com/user-attachments/assets/a6ba0c3c-b9f3-4900-b676-861fe177446d" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-49-52" src="https://github.com/user-attachments/assets/137d8bc2-fe9e-42b0-8593-dbd10e5b1722" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
