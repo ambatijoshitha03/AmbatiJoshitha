@@ -7,7 +7,13 @@ This repository documents my learning journey and hands-on implementation experi
 The work focuses on understanding and implementing the complete RTL-to-GDSII ASIC design flow using open-source EDA tools and the SKY130A Process Design Kit (PDK). Throughout the program, I explored fundamental VLSI concepts including CMOS fabrication, floorplanning, placement, timing analysis, clock tree synthesis, routing, parasitic extraction, physical verification, and final layout generation.
 
 The repository contains theory notes, implementation steps, command references, observations, screenshots, and design results obtained during the workshop exercises and practical labs.
+## Project Structure
 
+- [Section 1: Inception of Open-Source EDA, OpenLANE and SKY130 PDK](./section-1%20Inception%20of%20Open-Source%20EDA,%20OpenLANE%20and%20SKY130%20PDK)
+- [Section 2: Good Floorplan vs Bad Floorplan](./section-2%20Good%20floorplan%20vs%20bad%20floorplan)
+- [Section 3: Design Library Cell using Magic Layout](./section-3%20Design%20library%20cell%20using%20Magic%20Layout)
+- [Section 4: Pre-Layout Timing Analysis and Clock Tree Synthesis](./section-4%20Design%20library%20cell%20using%20Magic%20Layout)
+- [Section 5: Final Steps for RTL2GDS using TritonRoute and OpenSTA](./section-5%20Final%20steps%20for%20RTL2GDS%20using%20TritonRoute%20and%20OpenSTA)
 ## Repository Highlights
 
 - RTL-to-GDSII Physical Design Flow
