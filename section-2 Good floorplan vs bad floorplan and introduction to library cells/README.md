@@ -19,6 +19,7 @@ Die Area Dimensions
 
 - Width = 660.685 μm
 - Height = 671.405 μm
+- 
 Core Area Dimensions
 
 - Width = 649.52 μm
