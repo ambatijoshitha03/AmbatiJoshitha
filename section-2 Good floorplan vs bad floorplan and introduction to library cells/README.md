@@ -59,10 +59,8 @@ The generated picorv32a.floorplan.def file was examined after floorplanning. Thi
 
 ## Floorplan Visualization in Magic
 
-##
-
+## <img width="899" height="446" alt="image" src="https://github.com/user-attachments/assets/17134ce3-5714-44ed-a629-428b80eb11d6" />
 #
-
 The generated `picorv32a.floorplan.def` file was loaded into the Magic layout tool for visualization. The top-level floorplan view shows the overall chip layout, including the floorplan boundaries and placement rows created during the floorplanning stage. This view provides an overview of the physical organization of the design before cell placement and routing are performed.
 
 ## Exploring Pin Placement in Magic
