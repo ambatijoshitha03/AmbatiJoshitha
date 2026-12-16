@@ -14,7 +14,7 @@ The repository contains theory notes, implementation steps, command references, 
 - [section-3 Design library cell using Magic Layout and ngspice characterization](./section-3/)
 - [section-4 Pre-layout timing analysis and importance of good clock tree](./section-4/)
 - [section-5 Final steps for RTL2GDS using TritonRoute and OpenSTA](./section-5/)
-
+- [section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK](<./section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK/>)
 
  
 ## Repository Highlights
