@@ -120,8 +120,18 @@ To edit the extracted SPICE file and define simulation parameters, voltage sourc
 ## <img width="1837" height="660" alt="Screenshot from 2026-12-15 11-50-42" src="https://github.com/user-attachments/assets/afcb29b1-f373-4032-bfc5-8f2e6ceb875b" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 11-51-03" src="https://github.com/user-attachments/assets/0b8b0089-404c-4313-b80a-ad0ae9b87d84" />
 To simulate the extracted CMOS inverter netlist in ngspice and observe the transient response of the input and output waveforms.
-## 
+## Measuring Rise Time and Fall Time
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 11-53-44" src="https://github.com/user-attachments/assets/e194b779-0771-4064-9727-6311823dcb46" />
+To analyze the switching characteristics of the CMOS inverter by measuring the rise and fall transitions from the simulated waveform.
+## Waveform Analysis in ngspice
+## <img width="1918" height="432" alt="Screenshot from 2026-12-15 11-58-01" src="https://github.com/user-attachments/assets/ce9ba6f0-5018-4bb1-98d3-63cb727977bc" />
+To obtain numerical values from the transient simulation waveform for timing parameter calculations.
+## Timing Characterization
+The transient response of the extracted CMOS inverter was analyzed using ngspice. Rise time was calculated from the output waveform by measuring the time required for the signal to transition from 20% to 80% of its final value.
+**Rise Time = 0.05107 ns**
+Similarly, fall time, propagation delay, and other timing parameters can be obtained from the simulated waveforms to characterize the performance of the standard cell.
+
+
 
 
 
