@@ -42,6 +42,12 @@ run below commands
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-59-35" src="https://github.com/user-attachments/assets/9ffe273c-6838-486c-99aa-e502c9fb1224" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 22-01-17" src="https://github.com/user-attachments/assets/95463983-8ad1-4d09-bb0b-dc5c0fc94767" />
 ## <img width="883" height="445" alt="image" src="https://github.com/user-attachments/assets/87c89947-614f-4c64-9320-e3da11f16a00" />
+## <img width="1228" height="769" alt="WhatsApp Image 2026-12-16 at 7 36 38 PM" src="https://github.com/user-attachments/assets/a8b3d061-8650-4028-b753-9a327415c7fc" />
+## <img width="1276" height="769" alt="WhatsApp Image 2026-12-16 at 7 36 41 PM" src="https://github.com/user-attachments/assets/f4dbd606-a2b5-4e0e-8a49-0548c40b61a5" />
+## <img width="1306" height="771" alt="WhatsApp Image 2026-12-16 at 7 45 49 PM" src="https://github.com/user-attachments/assets/85be6a29-a3ca-4ded-a66e-c050b2f152b8" />
+## <img width="1270" height="765" alt="WhatsApp Image 2026-12-16 at 7 45 49 PM (1)" src="https://github.com/user-attachments/assets/fd4f768f-9c42-4d0c-bf59-a709301b7016" />
+
+
 
 
 
