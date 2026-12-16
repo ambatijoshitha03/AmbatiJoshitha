@@ -36,6 +36,16 @@ run below commands
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-08-05" src="https://github.com/user-attachments/assets/93a8c558-86db-4a06-bbf1-c4c0548c6073" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-40-15" src="https://github.com/user-attachments/assets/a6ba0c3c-b9f3-4900-b676-861fe177446d" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-49-52" src="https://github.com/user-attachments/assets/137d8bc2-fe9e-42b0-8593-dbd10e5b1722" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-50-25" src="https://github.com/user-attachments/assets/2c220222-c146-475e-b3ed-f2ab0cacd2a7" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-51-03" src="https://github.com/user-attachments/assets/b2dd0b9e-ddc2-42c4-8713-bd917b561371" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-59-17" src="https://github.com/user-attachments/assets/c233eb7a-2325-4b9c-9fae-1cde421b9666" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 21-59-35" src="https://github.com/user-attachments/assets/9ffe273c-6838-486c-99aa-e502c9fb1224" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 22-01-17" src="https://github.com/user-attachments/assets/95463983-8ad1-4d09-bb0b-dc5c0fc94767" />
+
+
+
+
+
 
 
 
