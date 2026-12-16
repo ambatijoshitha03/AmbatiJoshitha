@@ -35,9 +35,13 @@ I sincerely thank VLSI System Design (VSD) Corp. for organizing the program and 
 ## References
 
 OpenLANE: https://github.com/The-OpenROAD-Project/OpenLane
+
 Skywater 130 PDK: https://github.com/google/skywater-pdk
+
 OpenROAD: https://github.com/The-OpenROAD-Project/OpenROAD
+
 Magic VLSI Documentation:http://opencircuitdesign.com/magic/
+
 VLSI System Design (VSD) Workshop Resources
 
 
