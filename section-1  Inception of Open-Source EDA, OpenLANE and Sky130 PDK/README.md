@@ -87,8 +87,11 @@ This section of the synthesis report shows the utilization of various Sky130 sta
 Flop Ratio Calculation
 
 Flop Ratio = Number of D Flip-Flops / Total Number of Cells
+
 = 1613 / 14876
+
 = 0.10842
+
 Percentage of D Flip-Flops = 10.842%
 
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-21-26" src="https://github.com/user-attachments/assets/1848621f-1ef8-4341-959c-f73d4a78ac2a" />
