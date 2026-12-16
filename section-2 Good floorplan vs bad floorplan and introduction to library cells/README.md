@@ -1,7 +1,6 @@
 # Floorplan and Power Planning
 
 ## Floorplan Generation using OpenLANE
-
 #
 The floorplanning and placement stages of the OpenLANE flow. The session started with understanding the various factors considered during floorplanning, such as core area, die area, utilization factor, aspect ratio, macros, IPs, power planning, pin placement, and standard cells.
 After studying these concepts, the floorplanning process was executed for the picorv32a design. The generated reports and DEF files were examined to understand the physical dimensions of the design and the floorplan structure. The floorplan was then loaded into Magic for visualization and inspection.
