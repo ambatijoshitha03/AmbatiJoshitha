@@ -103,5 +103,30 @@ run_placement
 | Utilization (Padded) | 55% |
 | Rows | 238 |
 | Row Height | 2.7 μm |
-
 The placement stage was executed using the run_placement command. OpenLANE arranged the standard cells within the core area while considering utilization and wirelength optimization. The generated placement DEF file was saved and later visualized in Magic for further analysis.
+
+## Placement Analysis
+
+| Metric | Value |
+|---------|---------|
+| Total Displacement | 0.0 u |
+| Average Displacement | 0.0 u |
+| Maximum Displacement | 0.0 u |
+| Original HPWL | 766080.0 u |
+| Legalized HPWL | 779196.5 u |
+| Delta HPWL | 2% |
+The placement analysis shows that the cells were placed successfully with minimal impact on wirelength. The 2% HPWL change indicates efficient placement optimization.
+
+## Complete Placement Layout
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 17-43-30" src="https://github.com/user-attachments/assets/7c158c30-b86f-429a-8314-720d1ed31ec3" />
+#
+The placement layout was loaded in Magic. The standard cells were placed successfully within the core area according to the generated floorplan.
+
+## Detailed View of Standard Cell Placement 
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 17-44-23" src="https://github.com/user-attachments/assets/983d4528-426c-4cff-b410-714ae0dcc113" />
+#
+A closer view of the placement layout shows the arrangement of standard cells such as buffers, multiplexers, and flip-flops within the design.
+
+
