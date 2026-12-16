@@ -2,7 +2,7 @@
 
 ## Floorplan Generation using OpenLANE
 #
-The floorplanning and placement stages of the OpenLANE flow. The session started with understanding the various factors considered during floorplanning, such as core area, die area, utilization factor, aspect ratio, macros, IPs, power planning, pin placement, and standard cells.
+The floorplanning and placement stages of the OpenLANE flow,The session started with understanding the various factors considered during floorplanning, such as core area, die area, utilization factor, aspect ratio, macros, IPs, power planning, pin placement, and standard cells.
 After studying these concepts, the floorplanning process was executed for the picorv32a design. The generated reports and DEF files were examined to understand the physical dimensions of the design and the floorplan structure. The floorplan was then loaded into Magic for visualization and inspection.
 The placement stage was performed next using OpenLANE. During this stage, standard cells were arranged within the core area while considering routing resources and design constraints. The placement results were also viewed in Magic to examine the arrangement of cells before proceeding to later stages of the physical design flow
 
@@ -57,6 +57,10 @@ During floorplanning, OpenLANE generated the Power Distribution Network (PDN) fo
 
 The generated picorv32a.floorplan.def file was examined after floorplanning. This file contains floorplan details such as die dimensions, row definitions, placement information, and layout constraints required for subsequent design stages.
 
+## Floorplan Visualization in Magic
 
+##
 
- 
+#
+
+The generated `picorv32a.floorplan.def` file was loaded into the Magic layout tool for visualization. The top-level floorplan view shows the overall chip layout, including the floorplan boundaries and placement rows created during the floorplanning stage. This view provides an overview of the physical organization of the design before cell placement and routing are performed.
