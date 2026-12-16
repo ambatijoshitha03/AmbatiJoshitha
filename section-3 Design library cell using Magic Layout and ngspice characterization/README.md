@@ -45,14 +45,14 @@ The fabrication process begins with the selection of a lightly doped p-type sili
 ## <img width="955" height="536" alt="Screenshot 2026-12-13 102222" src="https://github.com/user-attachments/assets/60caab31-60c1-465f-925c-82ca79e69865" />
 ## <img width="959" height="539" alt="Screenshot 2026-12-13 102316" src="https://github.com/user-attachments/assets/5a2c70d4-9bea-495f-9c4f-fbce4ab41a11" />
 ## <img width="959" height="536" alt="Screenshot 2026-12-13 102510" src="https://github.com/user-attachments/assets/fa63b472-5077-447b-baeb-0c18cec4a58c" />
-# Well and P-Well Formation
+### Well and P-Well Formation
 The formation of N-well and P-well regions is an important step in the CMOS fabrication process. Using photolithography and ion implantation, specific dopants are introduced into selected regions of the silicon substrate. Boron ions are implanted to create the P-well region, while phosphorus ions are used to form the N-well region.
 After implantation, the wafer is subjected to a high-temperature drive-in diffusion process. This allows the implanted impurities to diffuse deeper into the substrate, forming well-defined N-well and P-well regions that serve as the foundation for PMOS and NMOS transistor fabrication
 
 ## <img width="946" height="539" alt="Screenshot 2026-12-13 102825" src="https://github.com/user-attachments/assets/b655b024-d250-4eb8-bcc0-230e3e3f9d10" />
 ## <img width="809" height="463" alt="Screenshot 2026-12-13 102910" src="https://github.com/user-attachments/assets/c6b9cff6-7f39-479f-bfa6-7f52a9915f88" />
 ## <img width="894" height="524" alt="Screenshot 2026-12-13 103100" src="https://github.com/user-attachments/assets/ceaa6d5e-bff1-4b9e-a09d-792aa3f002e3" />
-## Gate Formation
+### Gate Formation
 After the formation of N-well and P-well regions, the gate formation process is carried out. To achieve the desired threshold voltage, controlled ion implantation is performed in the respective well regions. Boron is implanted in the PMOS region, while phosphorus or arsenic is implanted in the NMOS region to adjust the electrical properties of the transistors.
 The previously formed oxide layer is then removed using hydrofluoric (HF) acid and a high-quality thin gate oxide layer is regrown. This thin oxide plays a critical role in controlling the channel current through the gate terminal.
 A polysilicon layer is subsequently deposited over the gate oxide and later patterned using photolithography and etching processes. The resulting polysilicon structure forms the transistor gate, which controls the switching operation of the CMOS device.
@@ -61,7 +61,7 @@ Proper gate formation is essential because transistor performance, threshold vol
 ## <img width="947" height="458" alt="Screenshot 2026-12-13 103651" src="https://github.com/user-attachments/assets/a8ca6986-b097-43be-8a27-a4fb15b0071e" />
 ## <img width="875" height="476" alt="Screenshot 2026-12-13 103807" src="https://github.com/user-attachments/assets/55219f4c-b2b1-4613-86c4-14358ce06643" />
 ## <img width="904" height="502" alt="Screenshot 2026-12-13 103854" src="https://github.com/user-attachments/assets/ae354e31-6dae-44f1-b3db-df14d4bae0b0" />
-## Lightly Doped Drain (LDD) Formation
+### Lightly Doped Drain (LDD) Formation
 Lightly Doped Drain (LDD) formation is introduced to reduce the electric field near the drain region of MOSFETs. Using photolithography and ion implantation, lightly doped source and drain extensions are created on both NMOS and PMOS devices. Phosphorus is implanted to form N-type regions, while boron is used for P-type regions. The LDD structure helps minimize hot electron effects and improves device reliability. This process is particularly important in deep submicron CMOS technologies.
 
 ## <img width="794" height="455" alt="Screenshot 2026-12-13 104117" src="https://github.com/user-attachments/assets/b736b540-addb-424c-93fb-94af9af7be74" />
@@ -70,12 +70,12 @@ Lightly Doped Drain (LDD) formation is introduced to reduce the electric field n
 ## <img width="823" height="479" alt="Screenshot 2026-12-13 104355" src="https://github.com/user-attachments/assets/ab331038-def3-457c-ad90-19309052e3c5" />
 ## <img width="868" height="368" alt="Screenshot 2026-12-13 104435" src="https://github.com/user-attachments/assets/27f61d4c-075f-43a2-a028-e5d296a16a78" />
 ## <img width="815" height="429" alt="Screenshot 2026-12-13 104718" src="https://github.com/user-attachments/assets/e67940d3-6d77-4d68-8895-70d4666d44bb" />
-## Source and Drain Formation
+### Source and Drain Formation
 After the formation of LDD regions, heavily doped source and drain regions are created through ion implantation. A thin screen oxide layer is used to prevent channeling during implantation and improve dopant distribution. Arsenic is implanted to form N+ regions for NMOS transistors, while boron is implanted to form P+ regions for PMOS transistors. High-temperature annealing is then performed to activate the dopants and repair crystal damage caused during implantation. This process completes the source and drain regions, enabling efficient current flow in the CMOS device.
 
 ## <img width="779" height="446" alt="Screenshot 2026-12-13 104947" src="https://github.com/user-attachments/assets/4a67d806-677a-4114-a777-fbdc74248901" />
 ## <img width="706" height="333" alt="Screenshot 2026-12-13 142947" src="https://github.com/user-attachments/assets/abe0fca8-53df-4477-a428-adaa118f0035" />
-#### Contacts and Interconnect Formation
+### Contacts and Interconnect Formation
 After the source and drain regions are formed, contacts and local interconnects are created to electrically connect different parts of the transistor. Titanium Nitride (TiN) is deposited and patterned to provide low-resistance connections, while unwanted TiN regions are removed using RCA cleaning. Higher-level metal layers are then formed to establish connections between different devices on the chip. Contact holes and vias are introduced to connect multiple metal layers, enabling signal and power routing throughout the integrated circuit. These interconnect structures complete the electrical connectivity required for circuit operation.
 
 
