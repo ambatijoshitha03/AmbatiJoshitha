@@ -89,18 +89,19 @@ Command Used
 run_placement
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-14 17-38-57" src="https://github.com/user-attachments/assets/cd156790-c355-4408-a0d2-3005b6bed875" />
 
-Placement Statistics
-Parameter	Value
-Total Instances	21099
-Fixed Instances	6354
-Nets	15449
-Design Area	420473.3 μm²
-Fixed Area	9141.3 μm²
-Movable Area	147800.5 μm²
-Utilization	36%
-Utilization (Padded)	55%
-Rows	238
-Row Height	2.7 μm
+## Placement Statistics
 
-Observation
+| Parameter | Value |
+|-----------|-------|
+| Total Instances | 21099 |
+| Fixed Instances | 6354 |
+| Nets | 15449 |
+| Design Area | 420473.3 μm² |
+| Fixed Area | 9141.3 μm² |
+| Movable Area | 147800.5 μm² |
+| Utilization | 36% |
+| Utilization (Padded) | 55% |
+| Rows | 238 |
+| Row Height | 2.7 μm |
+
 The placement stage was executed using the run_placement command. OpenLANE arranged the standard cells within the core area while considering utilization and wirelength optimization. The generated placement DEF file was saved and later visualized in Magic for further analysis.
