@@ -9,13 +9,15 @@ The work focuses on understanding and implementing the complete RTL-to-GDSII ASI
 The repository contains theory notes, implementation steps, command references, observations, screenshots, and design results obtained during the workshop exercises and practical labs.
 ## Contents
 
-- [section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK](./section-1/)
-- [section-2 Good floorplan vs bad floorplan and introduction to library cells](./section-2/)
-- [section-3 Design library cell using Magic Layout and ngspice characterization](./section-3/)
-- [section-4 Pre-layout timing analysis and importance of good clock tree](./section-4/)
-- [section-5 Final steps for RTL2GDS using TritonRoute and OpenSTA](./section-5/)
-- [section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK](<./section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK/>)
 - [section-1 Inception of Open-Source EDA, OpenLANE and Sky130 PDK](./section-1%20%20Inception%20of%20Open-Source%20EDA,%20OpenLANE%20and%20Sky130%20PDK/)
+
+- [section-2 Good floorplan vs bad floorplan and introduction to library cells](./section-2%20Good%20floorplan%20vs%20bad%20floorplan%20and%20introduction%20to%20library%20cells/)
+
+- [section-3 Design library cell using Magic Layout and ngspice characterization](./section-3%20Design%20library%20cell%20using%20Magic%20Layout%20and%20ngspice%20characterization/)
+
+- [section-4 Design library cell using Magic Layout and ngspice characterization](./section-4%20Design%20library%20cell%20using%20Magic%20Layout%20and%20ngspice%20characterization/)
+
+- [section-5 Final steps for RTL2GDS using TritonRoute and OpenSTA](./section-5%20Final%20steps%20for%20RTL2GDS%20using%20TritonRoute%20and%20OpenSTA/)
  
 ## Repository Highlights
 
