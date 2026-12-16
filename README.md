@@ -1,7 +1,8 @@
-DIGITAL VLSI SoC DESIGN AND PLANNING
+# DIGITAL VLSI SoC DESIGN AND PLANNING PROGRAM
 
-About the Workshop
-This repository contains my learning journey, practical implementations, notes, and results from the Digital VLSI SoC Design and Planning Program conducted by VLSI System Design (VSD).
+## About the Program
 
-Workshop Overview
-The workshop focuses on understanding the RTL-to-GDSII flow, Physical Design, and open-source EDA tools used in VLSI design.
+This repository documents my learning and practical experience in Digital VLSI SoC Design and Planning using open-source EDA tools.
+
+It includes technical concepts, practical implementations, commands, screenshots, and observations from the workshop.
+
