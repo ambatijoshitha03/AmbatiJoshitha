@@ -110,6 +110,24 @@ To examine the NMOS region of the CMOS inverter layout and verify the correspond
 #
 To extract the inverter layout and generate an extraction file (`.ext`) for further SPICE netlist generation and circuit characterization.
 
+## Measuring Layout Dimensions in Magic
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-32-02" src="https://github.com/user-attachments/assets/2ca8fbe8-1c7e-43bb-ad0f-30b357420471" />
+To verify the dimensions and coordinates of the CMOS inverter layout using the box command in Magic.
+## Modifying the Extracted SPICE Netlist
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 19-30-59" src="https://github.com/user-attachments/assets/996a367e-0aa5-4fde-b177-54bca43f4d2d" />
+To edit the extracted SPICE file and define simulation parameters, voltage sources, capacitances, and transistor models for circuit characterization.
+## CMOS Inverter Simulation using ngspice
+## <img width="1837" height="660" alt="Screenshot from 2026-12-15 11-50-42" src="https://github.com/user-attachments/assets/afcb29b1-f373-4032-bfc5-8f2e6ceb875b" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 11-51-03" src="https://github.com/user-attachments/assets/0b8b0089-404c-4313-b80a-ad0ae9b87d84" />
+To simulate the extracted CMOS inverter netlist in ngspice and observe the transient response of the input and output waveforms.
+## 
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 11-53-44" src="https://github.com/user-attachments/assets/e194b779-0771-4064-9727-6311823dcb46" />
+
+
+
+
+
+
 
 
 
