@@ -34,17 +34,13 @@ I sincerely thank VLSI System Design (VSD) Corp. for organizing the program and 
 
 ## References
 
-1. OpenLANE Documentation  
-   https://openlane.readthedocs.io
+1. OpenLANE Documentation :https://openlane.readthedocs.io
 
-2. OpenROAD Documentation  
-   https://openroad.readthedocs.io
+2. OpenROAD Documentation :https://openroad.readthedocs.io
 
-3. SKY130 PDK Documentation  
-   https://skywater-pdk.readthedocs.io
+3. SKY130 PDK Documentation:https://skywater-pdk.readthedocs.io
 
-4. Magic VLSI Documentation  
-   http://opencircuitdesign.com/magic/
+4. Magic VLSI Documentation:http://opencircuitdesign.com/magic/
 
 5. VLSI System Design (VSD) Workshop Resources
 
