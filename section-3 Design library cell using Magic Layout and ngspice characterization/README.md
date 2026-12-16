@@ -130,6 +130,21 @@ To obtain numerical values from the transient simulation waveform for timing par
 The transient response of the extracted CMOS inverter was analyzed using ngspice. Rise time was calculated from the output waveform by measuring the time required for the signal to transition from 20% to 80% of its final value.
 **Rise Time = 0.05107 ns**
 Similarly, fall time, propagation delay, and other timing parameters can be obtained from the simulated waveforms to characterize the performance of the standard cell.
+## DRC Rule Verification in SKY130 Using Magic
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 13-59-39" src="https://github.com/user-attachments/assets/a85bb981-537e-47b7-8d14-0f2a30fa3e4b" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-00-15" src="https://github.com/user-attachments/assets/72f04ce0-a33b-405d-9c14-f751796f4147" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-00-30" src="https://github.com/user-attachments/assets/0de5576a-9c0f-4251-8879-12927a2302f0" />
+## layout 
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-39-31" src="https://github.com/user-attachments/assets/ccc46e89-bf88-42b8-b462-f40182849e43" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-55-11" src="https://github.com/user-attachments/assets/37b45a6c-3352-49c9-864b-580d7166d902" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-55-35" src="https://github.com/user-attachments/assets/c60359d0-329e-4e62-856d-3b231cb8522f" />
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-57-43" src="https://github.com/user-attachments/assets/f41c46ee-22a4-4017-9ad9-cc0e00d85f32" />
+## <img width="884" height="451" alt="image" src="https://github.com/user-attachments/assets/327161ee-ca7f-46cd-88b4-0703cca32279" />
+
+
+
+
 
 
 
