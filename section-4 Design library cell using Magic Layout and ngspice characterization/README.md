@@ -17,9 +17,10 @@ Crosstalk occurs when adjacent signal wires interact through coupling capacitanc
 ## DRC-Clean Clock Tree Implementation
 ## <img width="632" height="510" alt="Screenshot 2026-12-14 232135" src="https://github.com/user-attachments/assets/93438916-03be-484a-8306-b5f2aad3ee6c" />
 A DRC-clean clock tree ensures that the clock network satisfies all physical design rules while maintaining timing integrity. During Clock Tree Synthesis (CTS), buffers are inserted strategically to balance clock delays, reduce skew, and distribute the clock signal efficiently across all sequential elements. Proper routing, spacing, and buffer placement help achieve reliable clock distribution without design rule violations, improving overall timing performance and signal integrity.
-## tracks.info
-## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-33-35" src="https://github.com/user-attachments/assets/6753caca-397d-49d4-87eb-9415f076d21a" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-37-05" src="https://github.com/user-attachments/assets/ac8154f6-58a6-4632-876a-c26ea02955e8" />
+
+#### tracks.info
+## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-33-35" src="https://github.com/user-attachments/assets/6753caca-397d-49d4-87eb-9415f076d21a" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-38-17" src="https://github.com/user-attachments/assets/97290b72-c625-45a5-957e-009ca34bf7be" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-51-25" src="https://github.com/user-attachments/assets/9b70ed75-9996-4f87-b7f9-b6da204e60be" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 17-53-42" src="https://github.com/user-attachments/assets/0fe6f237-2f6e-4e0b-b27c-db023ab7a526" />
