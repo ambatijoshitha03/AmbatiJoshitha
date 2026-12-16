@@ -1,8 +1,8 @@
-## Floorplanning
+# Floorplanning
 
 ## Floorplan Generation using OpenLANE
 
-command used run_synthesis
+command used run_floorplan
 
 ## Floorplan Execution and Core Area Generation
 
