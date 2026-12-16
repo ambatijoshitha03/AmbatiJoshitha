@@ -10,14 +10,16 @@ The repository contains theory notes, implementation steps, command references, 
 
 ## Repository Structure
 
-| Section | Topic Covered |
-|----------|---------------|
-| Section 1 | Inception of Open-Source EDA, OpenLANE, and SKY130 PDK |
-| Section 2 | Floorplanning Concepts: Good Floorplan vs Bad Floorplan and Introduction to Standard Cells |
-| Section 3 | Standard Cell Design Using Magic Layout and NGSpice Characterization |
-| Section 4 | Pre-Layout Timing Analysis and the Importance of Clock Tree Synthesis |
-| Section 5 | Final RTL-to-GDSII Implementation Using TritonRoute and OpenSTA |
+- [Section 1 - Inception of Open-Source EDA, OpenLANE and SKY130 PDK](./section-1%20Inception%20of%20Open-Source%20EDA,%20OpenLANE%20and%20Sky130%20PDK)
 
+- [Section 2 - Good Floorplan vs Bad Floorplan and Introduction to Library Cells](./section-2%20Good%20floorplan%20vs%20bad%20floorplan%20and%20introduction%20to%20library%20cells)
+
+- [Section 3 - Design Library Cell Using Magic Layout and NGSpice Characterization](./section-3%20Design%20library%20cell%20using%20Magic%20Layout%20and%20ngspice%20characterization)
+
+- [Section 4 - Pre-Layout Timing Analysis and Importance of Good Clock Tree](./section-4%20Pre-layout%20timing%20analysis%20and%20importance%20of%20good%20clock%20tree)
+
+- [Section 5 - Final Steps for RTL2GDS Using TritonRoute and OpenSTA](./section-5%20Final%20steps%20for%20RTL2GDS%20using%20TritonRoute%20and%20OpenSTA)
+- 
 ## Repository Highlights
 
 - RTL-to-GDSII Physical Design Flow
