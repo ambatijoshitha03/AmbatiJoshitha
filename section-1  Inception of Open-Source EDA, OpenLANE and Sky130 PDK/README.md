@@ -33,3 +33,71 @@ The OpenLANE ASIC flow describes the sequence of steps involved in converting an
 The physical design stage includes floorplanning, placement, clock tree synthesis (CTS), optimization and routing. After routing, timing analysis and physical verification are carried out to check the design. Finally, the completed layout is converted into GDSII format, which is used for chip manufacturing.
 
 This flow helps automate the major stages of ASIC design, from RTL code to the final physical layout.
+
+## OpenLANE Setup and Design Preparation
+
+## Objective
+To launch OpenLANE in interactive mode and prepare the picorv32a design for the ASIC implementation flow.
+Commands Used
+
+cd Desktop
+cd work/tools
+cd openlane_working_dir
+cd openlane
+
+docker
+pwd
+ls -ltr
+
+./flow.tcl -interactive
+
+package require openlane 0.9
+
+prep -design picorv32a
+
+
+## Running OpenLANE in Interactive Mode
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 11-40-46" src="https://github.com/user-attachments/assets/986f5560-173c-4ace-b79f-ad7d385e6eb8" />
+
+##
+
+In this step, I launched OpenLANE in interactive mode using the command ./flow.tcl -interactive and loaded the picorv32a design. The tool successfully read the configuration files, loaded the Sky130 PDK, and prepared the design environment. The terminal output confirms that the required LEF files were merged and the setup process completed successfully.
+
+## Synthesis of picorv32a Design
+# 
+Command Used
+run_synthesis
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 11-43-43" src="https://github.com/user-attachments/assets/7d7a7e77-99ce-4350-ae5a-fb6a5c537476" />
+
+##
+
+After preparing the picorv32a design in OpenLANE interactive mode, I executed the run_synthesis command to perform logic synthesis. During this stage, the RTL design was converted into a gate-level netlist using the Sky130 standard cell library. The terminal output indicates that timing analysis was completed successfully and the synthesis process finished without any critical errors. The generated synthesis netlist was stored in the results directory for further implementation stages.
+
+## Synthesis Report
+
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-12-06" src="https://github.com/user-attachments/assets/b3a01392-1bd6-4cb4-8a65-832f85a70c3e" />
+##
+The synthesis report displays the statistics of the picorv32a design after logic synthesis. It includes the number of wires, wire bits, public wires, and the total number of standard cells used in the design. The report shows that the synthesized design contains 14,876 cells
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-12-51" src="https://github.com/user-attachments/assets/ce125c6c-a54b-4151-97aa-991b917ef8cd" />
+##
+This section of the synthesis report shows the utilization of various Sky130 standard cells. The number of D Flip-Flops (sky130_fd_sc_hd__dfxtp_2) present in the design is 1613. The chip area reported after synthesis is 147712.9184 square microns.
+Flop Ratio Calculation
+Flop Ratio = Number of D Flip-Flops / Total Number of Cells
+= 1613 / 14876
+= 0.10842
+Percentage of D Flip-Flops = 10.842%
+## <img width="1920" height="892" alt="Screenshot from 2026-12-14 13-21-26" src="https://github.com/user-attachments/assets/1848621f-1ef8-4341-959c-f73d4a78ac2a" />
+##
+The synthesis statistics were verified from the generated report file 1-yosys_4.stat.rpt. This report contains detailed information regarding cell count, resource utilization, and area estimation produced by the Yosys synthesis tool.
+Results
+- Total Cells: 14876
+- D Flip-Flops: 1613
+- Flop Ratio: 0.10842
+- D Flip-Flop Percentage: 10.842%
+- Chip Area: 147712.9184 μm²
+
+
+
+
