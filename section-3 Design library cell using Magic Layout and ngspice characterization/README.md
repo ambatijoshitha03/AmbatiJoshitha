@@ -140,7 +140,6 @@ Similarly, fall time, propagation delay, and other timing parameters can be obta
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-55-11" src="https://github.com/user-attachments/assets/37b45a6c-3352-49c9-864b-580d7166d902" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-55-35" src="https://github.com/user-attachments/assets/c60359d0-329e-4e62-856d-3b231cb8522f" />
 ## <img width="1920" height="892" alt="Screenshot from 2026-12-15 14-57-43" src="https://github.com/user-attachments/assets/f41c46ee-22a4-4017-9ad9-cc0e00d85f32" />
-## <img width="884" height="451" alt="image" src="https://github.com/user-attachments/assets/327161ee-ca7f-46cd-88b4-0703cca32279" />
 
 
 
